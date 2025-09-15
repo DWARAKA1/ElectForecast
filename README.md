@@ -18,21 +18,23 @@ pip install -r requirements.txt
 
 ### 2. Train Model & Generate Forecast
 ```bash
-python train_forecast.py
+python run_forecast.py
 ```
 
 ### 3. Launch Web App
 ```bash
-streamlit run forecast_app.py
+streamlit run streamlit.py
 ```
 
 ## Files
 
 - `forecast_model.py` - Core forecasting model class
 - `train_forecast.py` - Model training and evaluation script
-- `forecast_app.py` - Streamlit web application
+- `run_forecast.py` - Quick forecast runner script
+- `streamlit.py` - Streamlit web application
 - `eda_notebook.ipynb` - Exploratory data analysis notebook
-- `eda.py` - EDA functions
+- `main.py` - Main entry point
+- `pyproject.toml` - Project configuration and dependencies
 
 ## Model Performance
 
